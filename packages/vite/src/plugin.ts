@@ -170,7 +170,7 @@ export function stewie(options?: StewiePluginOptions): Plugin {
       };
     },
 
-    // HMR: recompile changed .tsx files, preserve component state
+    // HMR: recompile changed .tsx files (full module reload; component state is not preserved)
     handleHotUpdate(ctx) {
       if (!ctx.file.endsWith('.tsx')) return;
       // Vite's default HMR handles module invalidation;

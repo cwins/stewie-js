@@ -1,5 +1,5 @@
 // @stewie-js/compiler — TSX to fine-grained reactive output
-export const version = '0.10.4';
+export const version = '0.10.5';
 
 import ts from 'typescript';
 import { dirname } from 'node:path';

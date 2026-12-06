@@ -1,4 +1,4 @@
-export const version = '0.10.4';
+export const version = '0.10.5';
 
 export { stewie } from './plugin.js';
 export type { StewiePluginOptions } from './plugin.js';

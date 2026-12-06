@@ -1,3 +1,12 @@
+## [0.10.5](https://github.com/cwins/stewie-js/compare/v0.10.4...v0.10.5) (2026-12-06)
+
+
+### Bug Fixes
+
+* **compiler:** auto-wrap bare signal reads in JSX attributes ([#11](https://github.com/cwins/stewie-js/pull/11)) ([491a551](https://github.com/cwins/stewie-js/commit/491a551b024ee3d53fa013d2e1090a039ed43dc1)), closes [#8](https://github.com/cwins/stewie-js/issues/8)
+* **create-stewie:** deliver head metadata in scaffolded SSR apps ([#12](https://github.com/cwins/stewie-js/pull/12)) ([05aff3f](https://github.com/cwins/stewie-js/commit/05aff3fb4fa5bc18728b0365af20fae2f7facbaa)), closes [#9](https://github.com/cwins/stewie-js/issues/9)
+
+
 ## [0.10.4](https://github.com/cwins/stewie-js/compare/v0.10.3...v0.10.4) (2026-09-17)
 
 
